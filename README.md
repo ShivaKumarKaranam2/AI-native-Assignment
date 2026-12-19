@@ -155,12 +155,3 @@ cd frontend
 npm run test
 ```
 
-## Known Limitations
-
-- **No real-time collaboration** — Last-write-wins auto-save; no operational transform or Y.js
-- **SQLite on Render free tier** — Data resets on redeploy without a persistent disk
-- **No document version history** — Edits overwrite the latest ProseMirror JSON state
-
-## License
-
-MIT
