@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:pointer-events-none disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-brand-600 text-white shadow-sm hover:bg-brand-500 focus:ring-brand-500;
+  }
+  .btn-secondary {
+    @apply btn border border-slate-200 bg-white text-slate-700 shadow-sm hover:bg-slate-50 focus:ring-slate-400;
+  }
+  .btn-danger {
+    @apply btn bg-red-600 text-white shadow-sm hover:bg-red-500 focus:ring-red-500;
+  }
+  .btn-outline {
+    @apply btn border border-slate-300 bg-transparent text-slate-700 hover:bg-slate-100 focus:ring-slate-400;
+  }
+  .input {
+    @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 shadow-sm transition-colors placeholder:text-slate-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/20;
+  }
+  .card {
+    @apply rounded-xl border border-slate-200 bg-white p-5 shadow-sm;
+  }
+}
+
+/* TipTap / ProseMirror rich-text styles */
+.tiptap {
+  @apply min-h-[560px] outline-none;
+}
+
+.tiptap > *:first-child {
+  margin-top: 0;
+}
+
+.tiptap p {
+  @apply mb-3 text-[15px] leading-7 text-slate-700;
+}
+
+.tiptap h1 {
+  @apply mb-4 mt-6 text-3xl font-bold tracking-tight text-slate-900;
+}
+
+.tiptap h2 {
+  @apply mb-3 mt-5 text-2xl font-semibold tracking-tight text-slate-900;
+}
+
+.tiptap h3 {
+  @apply mb-2 mt-4 text-xl font-semibold text-slate-900;
+}
+
+.tiptap strong {
+  @apply font-semibold text-slate-900;
+}
+
+.tiptap em {
+  @apply italic;
+}
+
+.tiptap u {
+  @apply underline decoration-slate-500 underline-offset-2;
+}
+
+.tiptap s {
+  @apply line-through text-slate-500;
+}
+
+.tiptap ul {
+  @apply mb-3 ml-6 list-disc list-outside space-y-1 text-[15px] text-slate-700;
+}
+
+.tiptap ol {
+  @apply mb-3 ml-6 list-decimal list-outside space-y-1 text-[15px] text-slate-700;
+}
+
+.tiptap li p {
+  @apply mb-1;
+}
+
+.tiptap blockquote {
+  @apply my-4 border-l-4 border-brand-500 bg-slate-50 py-2 pl-4 pr-3 italic text-slate-600 rounded-r-lg;
+}
+
+.tiptap code {
+  @apply rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[13px] text-pink-600;
+}
+
+.tiptap pre {
+  @apply my-4 overflow-x-auto rounded-lg bg-slate-900 p-4 font-mono text-sm text-slate-100;
+}
+
+.tiptap pre code {
+  @apply bg-transparent p-0 text-inherit;
+}
+
+.tiptap hr {
+  @apply my-6 border-t border-slate-200;
+}

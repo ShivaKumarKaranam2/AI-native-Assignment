@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Python / Backend
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+backend/uploads/
+
+# Node / Frontend
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+*.tsbuildinfo
+
+# Local walkthrough script (do not push)
+docs/WALKTHROUGH_SCRIPT.md

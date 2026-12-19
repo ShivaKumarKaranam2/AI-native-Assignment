@@ -1,0 +1,1 @@
+// Minimal setup — no DOM matchers needed for unit tests
